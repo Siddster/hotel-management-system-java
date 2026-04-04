@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Booking
+comment1.params=room\ guest
+comment1.target=Booking(Room,\ Guest)
+comment2.params=
+comment2.target=void\ displayDetails()
+numComments=3

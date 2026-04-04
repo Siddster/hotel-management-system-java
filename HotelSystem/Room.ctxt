@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Room
+comment0.text=\r\n\ Represents\ a\ specific\ room\ in\ the\ hotel.\r\n\ Inherits\ from\ HotelEntity\ and\ adds\ attributes\ for\ pricing,\ type,\ and\ availability.\r\n
+comment1.params=id\ type\ price
+comment1.target=Room(java.lang.String,\ java.lang.String,\ double)
+comment1.text=\r\n\ Initializes\ a\ new\ Room\ instance.\r\n\ @param\ id\ Unique\ room\ number/identifier.\r\n\ @param\ type\ Category\ of\ the\ room\ (e.g.,\ Deluxe,\ Suite).\r\n\ @param\ price\ Nightly\ cost\ of\ the\ room.\r\n
+comment2.params=
+comment2.target=boolean\ isAvailable()
+comment2.text=\r\n\ Checks\ if\ the\ room\ is\ currently\ vacant.\r\n\ @return\ true\ if\ available,\ false\ if\ occupied.\r\n
+comment3.params=available
+comment3.target=void\ setAvailable(boolean)
+comment3.text=\r\n\ Updates\ the\ occupancy\ status\ of\ the\ room.\r\n\ @param\ available\ Boolean\ status\ to\ set.\r\n
+comment4.params=
+comment4.target=void\ displayDetails()
+comment4.text=\r\n\ Overrides\ the\ parent\ display\ method\ to\ include\ room-specific\ info.\r\n
+numComments=5

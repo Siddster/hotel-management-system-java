@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=HotelEntity
+comment0.text=\r\n\ Base\ class\ representing\ a\ generic\ entity\ within\ the\ Hotel\ Management\ System.\r\n\ Provides\ common\ attributes\ like\ ID\ and\ shared\ functionality\ for\ displaying\ details.\r\n
+comment1.params=id
+comment1.target=HotelEntity(java.lang.String)
+comment1.text=\r\n\ Constructor\ for\ HotelEntity.\r\n\ @param\ id\ The\ unique\ identifier\ for\ the\ entity.\r\n
+comment2.params=
+comment2.target=java.lang.String\ getId()
+comment2.text=\r\n\ @return\ The\ unique\ ID\ of\ the\ entity.\r\n
+comment3.params=
+comment3.target=void\ displayDetails()
+comment3.text=\r\n\ Prints\ the\ common\ details\ of\ the\ entity\ to\ the\ console.\r\n
+numComments=4
